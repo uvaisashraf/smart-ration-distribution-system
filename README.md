@@ -1,43 +1,44 @@
-# Smart Ration Distribution System
+Smart Ration Distribution System
 
-An IoT-based automatic ration distribution system designed to make ration distribution faster, more transparent, and easier to manage.
+An IoT based automatic ration distribution system made using ESP32, RFID, Telegram bot, LCD display and servo motors.
 
-## 🚀 Project Overview
+Project Overview
 
-The Smart Ration Distribution System uses an ESP32 microcontroller, RFID authentication, Telegram bot, LCD display, and servo motors to automate ration distribution.
+This project is designed to make the ration distribution process easier and more automated.
 
-Users can authenticate using an RFID card, check their available ration balance, and request ration items through the Telegram bot. The system processes the request and controls servo motors to dispense the required quantity.
+The user can use an RFID card to access the system. They can also use a Telegram bot to check their ration balance and request ration items.
 
-An administrator can register new RFID cards and block existing cards when required.
+The ESP32 processes the request and controls the servo motors to dispense the required amount of ration.
 
-## ✨ Features
+The admin can add new RFID cards and block existing RFID cards when needed.
 
-- ESP32-based control system
-- RFID-based user authentication
-- Telegram bot interface
-- User balance checking
-- Ration purchase requests
-- 16×2 LCD display
+Features
+
+- ESP32 based system
+- RFID based user authentication
+- Telegram bot
+- Check ration balance
+- Request ration items
+- 16x2 LCD display
 - Automatic ration dispensing
 - Servo motor control
-- Admin-controlled RFID registration
-- Admin-controlled RFID card blocking
-- Digital transaction handling
-- Reduced manual intervention
+- Admin can add new RFID cards
+- Admin can block RFID cards
+- Digital transaction records
 
-## 🛠️ Hardware
+Hardware Used
 
 - ESP32
 - RFID reader
-- RFID cards/tags
-- 16×2 LCD display
-- SG90 servo motors ×2
+- RFID cards
+- 16x2 LCD display
+- 2 SG90 servo motors
 - Push button
 - Breadboard
 - Connecting wires
 - Ration dispensing mechanism
 
-## 💻 Software
+Software Used
 
 - Arduino IDE
 - C/C++
@@ -45,86 +46,69 @@ An administrator can register new RFID cards and block existing cards when requi
 - ESP32 Wi-Fi
 - RFID library
 - LiquidCrystal library
-- Servo motor control
+- Servo library
 
-## 🔄 System Workflow
+How It Works
 
-1. User authenticates using an RFID card.
-2. The system verifies the RFID card.
+1. The user scans their RFID card.
+2. The system checks whether the RFID card is valid.
 3. The user can interact with the Telegram bot.
-4. The user checks their available ration balance.
-5. The user requests a ration item.
-6. The ESP32 receives and processes the request.
-7. The LCD displays the system status.
-8. Servo motors operate the dispensing mechanism.
-9. The user's available balance is updated.
-10. The transaction is recorded digitally.
+4. The user can check their ration balance.
+5. The user can request a ration item.
+6. The ESP32 receives the request.
+7. The LCD shows the current status.
+8. The servo motor dispenses the ration.
+9. The user's balance is updated.
+10. The transaction is recorded.
 
-## 👨‍💼 Admin Functions
+Admin Functions
 
-The administrator can:
+The admin can add new RFID cards to the system.
 
-- Register new RFID cards
-- Manage registered users
-- Block RFID cards
-- Control access to the system
+The admin can also block RFID cards when required. A blocked card cannot be used to access the system.
 
-## 🔐 Security
+Security
 
-The current prototype uses RFID-based authentication and administrator-controlled card management.
+The current version uses RFID for authentication.
 
-Blocked RFID cards cannot be used to access the system.
+As a future improvement, I plan to add two step verification using OTP.
 
-### Planned Security Upgrade
+The planned process will be:
 
-A future version will implement **Two-Step Verification using OTP** to provide an additional layer of authentication.
+RFID Card → OTP Verification → System Access
 
-The planned authentication flow is:
+Project Status
 
-**RFID Card → OTP Verification → System Access**
-
-## 🎯 Objective
-
-The main objective is to create a low-cost automated ration distribution system that can improve efficiency, reduce manual errors, and provide a more transparent distribution process.
-
-The system aims to reduce manual intervention while maintaining controlled and authenticated access to ration distribution.
-
-## 🔮 Future Improvements
-
-- Two-Step Verification using OTP
-- Mobile application
-- Cloud database
-- Online transaction history
-- Multiple ration items
-- Weight-based dispensing
-- Admin dashboard
-- Real-time monitoring
-- Improved security and authentication
-- Remote system monitoring
-
-## 📌 Project Status
-
-**Current Prototype**
-
-The current prototype supports:
+The current prototype includes:
 
 - RFID authentication
-- Telegram-based interaction
+- Telegram bot
 - Ration balance checking
 - Ration purchase requests
-- Automatic dispensing using servo motors
+- Automatic ration dispensing
 - Admin RFID registration
 - Admin RFID blocking
 
-**Planned:**
+Future Improvements
 
-- OTP-based Two-Step Verification
-- Cloud-based data management
+- OTP based two step verification
 - Mobile application
-- Advanced monitoring and analytics
+- Cloud database
+- Online transaction history
+- Support for multiple ration items
+- Weight based ration dispensing
+- Admin dashboard
+- Real time monitoring
+- Better security
 
-## 👨‍💻 Author
+Objective
 
-**Uvais Ashraf**
+The main goal of this project is to make ration distribution easier, faster and more automated.
+
+I am developing this project as a student project and plan to improve it with more features in the future.
+
+Author
+
+Uvais Ashraf
 
 Student Project
